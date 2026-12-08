@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" fill="none">
+  <title>创客观察空间构想</title>
+  <desc>温暖木色的创客工坊，玻璃隔断后的三维打印机、机械臂模型与前景的积木探索桌。</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="720" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#E7E7D5"/><stop offset="1" stop-color="#C9D2B7"/></linearGradient>
+    <linearGradient id="glass" x1="66" y1="45" x2="556" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#C2D0B6" stop-opacity=".15"/><stop offset="1" stop-color="#7B9B82" stop-opacity=".26"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="280" x2="720" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#DFCFAD"/><stop offset="1" stop-color="#CBB28B"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5F6F4C" flood-opacity=".17"/></filter>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h720v500H0z"/>
+  <path d="m0 324 720-28v204H0Z" fill="url(#floor)"/>
+  <path d="m0 398 720-40M0 468l720-43M150 318 60 500m239-188-25 188m157-193 67 193m61-199 147 199" stroke="#AD9773" stroke-width="2" opacity=".25"/>
+  <!-- Window in the enclosed workshop. -->
+  <path d="M117 57h209v142H117Z" fill="#E7ECD8"/>
+  <path d="M117 171c39-52 60-6 96-22 49-23 74-11 113 15v35H117Z" fill="#A0B58B"/>
+  <path d="M153 199V67" stroke="#7B925F" stroke-width="4"/><ellipse cx="153" cy="85" rx="29" ry="45" fill="#9AB47F"/>
+  <path d="M117 57h209v142H117Zm105 0v142m-105-72h209" stroke="#D6D7BC" stroke-width="8"/>
+  <path d="M112 199h219v9H112Z" fill="#B0B99A"/>
+  <!-- Tool board, deliberately free of machine safety claims. -->
+  <path d="M390 54h156v127H390Z" fill="#D3C6A4"/>
+  <g fill="#ABAD89"><circle cx="409" cy="73" r="2"/><circle cx="434" cy="73" r="2"/><circle cx="459" cy="73" r="2"/><circle cx="484" cy="73" r="2"/><circle cx="509" cy="73" r="2"/><circle cx="532" cy="73" r="2"/><circle cx="409" cy="98" r="2"/><circle cx="434" cy="98" r="2"/><circle cx="459" cy="98" r="2"/><circle cx="484" cy="98" r="2"/><circle cx="509" cy="98" r="2"/><circle cx="532" cy="98" r="2"/><circle cx="409" cy="123" r="2"/><circle cx="434" cy="123" r="2"/><circle cx="459" cy="123" r="2"/><circle cx="484" cy="123" r="2"/><circle cx="509" cy="123" r="2"/><circle cx="532" cy="123" r="2"/><circle cx="409" cy="148" r="2"/><circle cx="434" cy="148" r="2"/><circle cx="459" cy="148" r="2"/><circle cx="484" cy="148" r="2"/><circle cx="509" cy="148" r="2"/><circle cx="532" cy="148" r="2"/></g>
+  <path d="M419 90v45" stroke="#687E5C" stroke-width="7" stroke-linecap="round"/><path d="M407 87h25v11h-25Z" fill="#77926C"/>
+  <path d="M463 88v49" stroke="#B17C55" stroke-width="5" stroke-linecap="round"/><path d="M456 84h14v16h-14Z" fill="#647C5D"/>
+  <path d="m493 109 25 27m-25 0 25-27" stroke="#6E8362" stroke-width="4" stroke-linecap="round"/><circle cx="490" cy="103" r="6" stroke="#6E8362" stroke-width="3"/><circle cx="521" cy="103" r="6" stroke="#6E8362" stroke-width="3"/>
+  <!-- Main workbench and compact enclosed printer. -->
+  <path d="M91 267h461v22H91Z" fill="#A1835C"/><path d="M107 289v62m428-62v52" stroke="#9B805D" stroke-width="12"/>
+  <path d="M91 259h461v12H91Z" fill="#D5B88A"/>
+  <g filter="url(#shadow)">
+    <path d="M127 154h134v105H127Z" fill="#456B54"/>
+    <path d="m127 154 20-12h133l-19 12Z" fill="#6D8A69"/><path d="m261 154 19-12v104l-19 13Z" fill="#355B48"/>
+    <path d="M139 166h110v75H139Z" fill="#B8C8A9"/><path d="M139 166h110v75H139Z" fill="#789A7C" fill-opacity=".26"/>
+    <path d="M150 175h88m-79-2v57m70-57v57" stroke="#55765C" stroke-width="4"/>
+    <path d="M154 231h79v5h-79Z" fill="#56745A"/>
+    <path d="M192 178v22" stroke="#345B47" stroke-width="5"/><path d="M184 194h16v9h-16Z" fill="#405E49"/>
+    <path d="m191 204-2 8" stroke="#AF8E61" stroke-width="2"/>
+    <path d="M178 230v-9a11 11 0 0 1 22 0v9Z" fill="#E1B789"/>
+    <path d="M180 217h18m-20 5h22m-22 5h22" stroke="#BF9467" stroke-width="1.5"/>
+    <path d="M137 249h43v4h-43Z" fill="#ABBE93"/><circle cx="245" cy="250" r="3" fill="#D5DEA8"/>
+  </g>
+  <!-- A small robot arm behind the observation glass. -->
+  <ellipse cx="387" cy="252" rx="46" ry="11" fill="#9A9971"/><path d="M359 243h55v10h-55Z" fill="#7A8F69"/><path d="M377 217h22v26h-22Z" fill="#5D7A58"/>
+  <path d="m389 216-25-40 30-27" stroke="#C58C61" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m395 149 36 19" stroke="#D4A575" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="365" cy="176" r="11" fill="#E1B88B"/><circle cx="365" cy="176" r="5" fill="#69805C"/><circle cx="394" cy="150" r="9" fill="#B57B52"/><circle cx="394" cy="150" r="4" fill="#6B7E5A"/>
+  <path d="m431 168 8 10m-4-12 12 3m-8 9 5-4m3-5-1 6" stroke="#577351" stroke-width="4" stroke-linecap="round"/>
+  <path d="M468 244h45v15h-45Z" fill="#BBA27B"/><path d="M474 225h33v19h-33Z" fill="#DEC499"/><path d="m474 225 16-8 17 8-16 8Z" fill="#F0D7AD"/>
+  <!-- Transparent separation is visible as structure, not a claim of completion. -->
+  <path d="M54 24h522v320H54Z" fill="url(#glass)"/>
+  <path d="M54 24h522v320H54ZM313 24v320M54 312h522" stroke="#7F9279" stroke-width="9"/>
+  <path d="m82 42 70-1-70 258Zm248 0h50l-50 183Z" fill="#F2F1D9" opacity=".18"/>
+  <path d="M287 166v38m50-38v38" stroke="#DDE1C8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Foreground child-height construction table. -->
+  <ellipse cx="346" cy="450" rx="189" ry="29" fill="#8B8C67" opacity=".16"/>
+  <g filter="url(#shadow)">
+    <path d="m192 382-9 87m286-93 10 81" stroke="#9C7C53" stroke-width="14" stroke-linecap="round"/>
+    <path d="m153 364 244-44c15-2 30 1 42 7l86 44c18 9 17 21 0 27l-242 61c-15 4-28 2-41-5l-91-54c-15-9-15-23 2-29Z" fill="#B89366"/>
+    <path d="m153 355 244-44c15-2 30 1 42 7l86 44c18 9 17 21 0 27l-242 61c-15 4-28 2-41-5l-91-54c-15-9-15-23 2-29Z" fill="#E3C89D"/>
+    <!-- Tactile architectural blocks. -->
+    <path d="m241 356 29-6 26 14-29 7Z" fill="#E4E7CD"/><path d="m241 356 26 15v39l-26-14Z" fill="#C8D2B2"/><path d="m267 371 29-7v39l-29 7Z" fill="#A5B693"/>
+    <path d="m238 352 26-29 35 36-32 8Z" fill="#709069"/>
+    <path d="m327 362 34-8 27 15-34 9Z" fill="#E1B487"/><path d="m327 362 27 16v29l-27-14Z" fill="#D39A6A"/><path d="m354 378 34-9v29l-34 9Z" fill="#BC8257"/>
+    <path d="m366 337 22-4 21 11-22 5Z" fill="#EDE4C6"/><path d="m366 337 21 12v23l-21-12Z" fill="#DCD4B7"/><path d="m387 349 22-5v22l-22 6Z" fill="#BBC4A3"/>
+    <path d="m430 356 25-6 21 11-25 6Z" fill="#9FB48E"/><path d="m430 356 21 11v20l-21-11Z" fill="#79946A"/><path d="m451 367 25-6v20l-25 6Z" fill="#63825A"/>
+    <path d="m308 412 17-4 15 8-17 5Z" fill="#F1DAAF"/><path d="m308 412 15 9v12l-15-8Zm15 9 17-5v12l-17 5Z" fill="#D8B789"/>
+  </g>
+  <!-- Green corner and an unhurried place to sit. -->
+  <path d="M622 307h50l-6 59h-38Z" fill="#B68C64"/><path d="M646 308V160m0 103-27-30m27-5 22-27" stroke="#5B7750" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="616" cy="226" rx="12" ry="27" transform="rotate(-38 616 226)" fill="#6B8A5C"/><ellipse cx="670" cy="196" rx="12" ry="28" transform="rotate(32 670 196)" fill="#849F6C"/><ellipse cx="646" cy="159" rx="13" ry="29" fill="#769665"/>
+  <path d="m576 419-4 42m67-47 5 42" stroke="#9B7D58" stroke-width="9" stroke-linecap="round"/><ellipse cx="607" cy="410" rx="48" ry="16" fill="#DAB88A"/><path d="M570 374v34m73-34v34" stroke="#B19468" stroke-width="7" stroke-linecap="round"/><path d="M570 366c24-11 49-11 73 0v14c-23-9-49-9-73 0Z" fill="#CDAE7F"/>
+  <path d="M101 0v42" stroke="#A2A78B" stroke-width="3"/><path d="M76 63c1-17 10-25 25-25s24 8 25 25Z" fill="#C4AD83"/><ellipse cx="101" cy="63" rx="25" ry="5" fill="#F1DBB5"/>
+</svg>

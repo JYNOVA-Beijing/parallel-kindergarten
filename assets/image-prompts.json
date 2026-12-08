@@ -1,0 +1,57 @@
+{
+  "description": "Photorealistic design visualizations for 未来启航 kindergarten website. AI generated concepts; not photographs of a completed campus.",
+  "created_date": "2026-12-01",
+  "tool_route": "built-in image_gen.imagegen (image_gen__imagegen); no CLI/API fallback",
+  "use_case": "photorealistic-natural",
+  "assets": [
+    {
+      "path": "assets/campus-garden-realistic.png",
+      "width": 1374,
+      "height": 1145,
+      "bytes": 3541855,
+      "prompt": "Use case: photorealistic-natural. Asset type: realistic kindergarten website architectural design visualization. Create ONE high-quality photographic-looking image, landscape composition approximately 6:5. Subject: a welcoming full-size contemporary low-rise kindergarten in a leafy garden in China, warm white plaster facade, large realistic windows with pale oak trim, a modest pitched roof, mature trees, layered green planting and a natural stone garden path leading to the entrance. Camera at adult eye level, 35mm architectural photography, genuine building scale and plausible construction. Soft natural morning daylight and realistic leaf shadows. Real plaster texture, timber grain, glass reflections, planted soil and stone details. Calm warm educational environment, sophisticated and real. No people, no signage, no text, no watermark. Avoid illustration, cartoon, toy house, miniature aesthetic, isometric rendering, flat colors, fantasy architecture, exaggerated glossy CGI.",
+      "web_path": "assets/campus-garden-realistic.jpg",
+      "web_bytes": 633766
+    },
+    {
+      "path": "assets/space-sandbox-realistic.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2503242,
+      "prompt": "Use case: photorealistic-natural. Asset type: realistic kindergarten website interior design visualization. ONE landscape 3:2 image with the fidelity of architectural editorial photography, 35mm lens natural perspective. Main subject prominently filling the foreground is a real child-height large rectangular interactive SMART CITY TEACHING SAND-TABLE in a bright contemporary kindergarten classroom: pale oak tabletop with rounded corners and visible realistic construction joints, carefully built small white and natural wood building scale models, an organized road network with clean white lane markings, one compact educational robotic car, miniature planted trees. Clearly a physical educational tabletop model inside a FULL-SIZE real classroom, not a cartoon city. Background real low oak storage shelves, sage-green accents, large windows and subtle greenery. Diffused natural window daylight, realistic material grain, matte wood, tactile model surfaces, slight natural imperfections, believable scale. No people, no text, no watermark, no floating holograms, no fantastical interface, no illustration, no cartoon, no plastic dollhouse aesthetic, no overly glossy CGI.",
+      "web_path": "assets/space-sandbox-realistic.jpg",
+      "web_bytes": 360555
+    },
+    {
+      "path": "assets/space-rest-realistic.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2487171,
+      "prompt": "Use case: photorealistic-natural. Asset type: realistic kindergarten website nap-room interior design visualization. ONE landscape 3:2 image with architectural editorial photography fidelity and realistic perspective, 35mm lens. A calm comfortable real kindergarten nap room, several neatly arranged low pale oak child-sized beds with softly rumpled cotton and linen quilts in muted sage and warm cream, real fitted mattresses, gentle white curtains filtering natural afternoon daylight, practical low wooden shelving. Acoustic ceiling includes a restrained scattering of tiny warm star-like pinpoints, subtle and physically plausible, not a fantasy night sky. Real full-size room, coherent child-scale furniture, believable materials, soft shadows, cotton weave and timber grain, tactile peaceful environment, refined educational interiors. No people, no text, no watermark. Avoid cartoons, illustration, exaggerated stars and moon, outer space, floating objects, dollhouse aesthetics, plastic beds, overly glossy CGI.",
+      "web_path": "assets/space-rest-realistic.jpg",
+      "web_bytes": 306856
+    },
+    {
+      "path": "assets/space-maker-realistic.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2579183,
+      "prompt": "Use case: photorealistic-natural. Asset type: realistic kindergarten website science workshop interior design visualization. ONE landscape 3:2 image, detailed architectural editorial photography fidelity, 35mm realistic perspective. A bright real contemporary kindergarten science maker classroom: large pale oak child-height worktable prominently in foreground with tangible real teaching aids, a neatly arranged wooden STEM construction kit with a few interlocking gears and natural wood blocks, one simple small educational wheeled robot, and a physical handheld magnifier. In background a glass safety partition clearly separates adult-controlled machinery, an enclosed realistic desktop 3D printer and compact educational robot arm behind glass. Sage-green storage shelving and a little greenery, large real windows, natural daylight. Coherent practical hardware sizes, believable mechanics and real tactile wood grain, metal, glass and matte plastic, soft natural shadows, sophisticated warm educational interior. No children or people, no text, no logos, no watermark, no holograms, no floating objects, no cartoon, no illustration, no dollhouse aesthetic, no overly glossy CGI.",
+      "web_path": "assets/space-maker-realistic.jpg",
+      "web_bytes": 405391
+    },
+    {
+      "path": "assets/ai-companion-realistic.png",
+      "width": 1374,
+      "height": 1145,
+      "bytes": 2514021,
+      "prompt": "Use case: product-mockup. Asset type: photorealistic kindergarten website teaching-device design visualization. Generate ONE square or 6:5 editorial product photograph, 50mm lens realistic perspective. Main subject is a PRACTICAL real kindergarten tabletop AI reading and conversation companion device, a physically plausible manufacturable design concept. Compact sturdy warm off-white rounded enclosure approximately 20cm tall on a broad stable base, sage-green woven acoustic speaker fabric inset, THREE LARGE easy-to-press tactile physical buttons on an angled top-front control surface with simple clearly embossed pictogram icons for reading (open book), listening (microphone) and stop (square), one small understated functional indicator LED. No screen needed. No face, no eyes, no limbs, no antennae, no decorative cartoon robot. Real enclosure seams and modest material texture, matte molded material and tactile textile. Device entirely visible and prominently framed in the central 65 percent of image, practical accessible buttons and stable placement. Set on a real pale-oak child-height classroom table next to ONE opened wordless illustrated picturebook and a few natural wooden letter blocks. Background softly blurred sage shelves, large window and green garden beyond. Soft natural daylight, real wood grain, fabric weave, subtle contact shadows, warm white oak and sage palette, sophisticated calm early-years learning environment. Product looks usable as a reading and conversation teaching aid rather than a decorative toy. No people, no brand logos, no written text, no watermark, no holograms, no science-fiction interfaces, no glossy fantasy robot, no cartoon, no illustration. Landscape-safe composition cropped centrally, no critical object at edge.",
+      "web_path": "assets/ai-companion-realistic.jpg",
+      "web_bytes": 321470,
+      "use_case": "product-mockup",
+      "tool_route": "built-in image_gen.imagegen (image_gen__imagegen); no CLI/API fallback"
+    }
+  ],
+  "web_encoding": "JPEG quality 90, unchanged dimensions, System.Drawing; original PNGs retained",
+  "web_total_bytes": 2028038
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" fill="none">
+  <title>星空午休空间构想</title>
+  <desc>低饱和深绿色安静午休室，弧形窗外的月亮、柔和星光与整齐的儿童小床。</desc>
+  <defs>
+    <linearGradient id="nightWall" x1="300" y1="0" x2="400" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#35594E"/><stop offset="1" stop-color="#6C8170"/></linearGradient>
+    <linearGradient id="nightSky" x1="380" y1="45" x2="380" y2="278" gradientUnits="userSpaceOnUse"><stop stop-color="#1E443B"/><stop offset="1" stop-color="#456C59"/></linearGradient>
+    <linearGradient id="bed" x1="0" y1="275" x2="200" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#D7DBC2"/><stop offset="1" stop-color="#A8B8A0"/></linearGradient>
+    <linearGradient id="light" x1="172" y1="94" x2="172" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#D9DCB6" stop-opacity=".14"/><stop offset="1" stop-color="#D9DCB6" stop-opacity="0"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="bedShadow"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#182F28" flood-opacity=".2"/></filter>
+    <clipPath id="window"><path d="M300 141a95 95 0 0 1 190 0v136H300Z"/></clipPath>
+  </defs>
+  <path fill="url(#nightWall)" d="M0 0h720v500H0z"/>
+  <path d="m0 345 720-41v196H0Z" fill="#8E957D"/>
+  <path d="m0 403 720-41M0 473l720-48M169 336 80 500m222-172-2 172m131-179 63 179m40-187 142 187" stroke="#6F7D67" stroke-width="2" opacity=".4"/>
+  <path d="M286 141a109 109 0 0 1 218 0v150H286Z" fill="#86957B"/>
+  <g clip-path="url(#window)">
+    <path d="M300 45h190v232H300Z" fill="url(#nightSky)"/>
+    <circle cx="429" cy="103" r="27" fill="#EBE2B0"/>
+    <circle cx="440" cy="94" r="23" fill="#264C40"/>
+    <path d="M288 251c64-65 107-10 162-41 28-16 45-9 69 4v70H288Z" fill="#426F53"/>
+    <path d="M297 268c59-38 115 9 201-18v40H297Z" fill="#557F5A"/>
+    <g fill="#DDE4BD"><circle cx="330" cy="140" r="1.6"/><circle cx="369" cy="91" r="1.3"/><circle cx="404" cy="173" r="1.6"/><circle cx="460" cy="159" r="1.2"/><circle cx="345" cy="209" r="1.1"/><circle cx="452" cy="218" r="1.3"/></g>
+  </g>
+  <path d="M300 141a95 95 0 0 1 190 0v136H300Zm95-95v231m-95-84h190" stroke="#B1B59A" stroke-width="7"/>
+  <path d="M282 287h226v13H282Z" fill="#9EA68A"/>
+  <!-- Drapery and the gentle light of a star projector. -->
+  <path d="M270 35h33c-1 90-13 162-4 273l-37 3c19-82 17-167 8-276Z" fill="#7B927D"/>
+  <path d="M283 42c7 88-5 170-6 251m13-249c2 97-2 181-1 250" stroke="#A2B29A" stroke-opacity=".35" stroke-width="3"/>
+  <path d="M498 35h31c-11 100-7 203 7 276l-35-4c7-105-2-181-3-272Z" fill="#7B927D"/>
+  <path d="M513 42c-8 94-3 180 7 252m-13-251c-1 86-1 172 4 252" stroke="#A2B29A" stroke-opacity=".35" stroke-width="3"/>
+  <path d="m153 96-98 238h251L184 96Z" fill="url(#light)"/>
+  <ellipse cx="169" cy="99" rx="35" ry="14" fill="#D5D9AF" opacity=".14" filter="url(#glow)"/>
+  <path d="M169 0v70" stroke="#9AA58B" stroke-width="3"/><path d="M139 97c0-17 12-30 30-30s30 13 30 30Z" fill="#BFC8A3"/><ellipse cx="169" cy="97" rx="30" ry="6" fill="#E2DDB7"/>
+  <g fill="#D2D9AF" opacity=".7"><path d="m100 58 2 5 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path d="m229 115 2 5 6 2-6 2-2 5-2-5-5-2 5-2Z"/><path d="m577 81 3 7 7 2-7 3-3 7-2-7-7-3 7-2Z"/><circle cx="83" cy="149" r="2"/><circle cx="218" cy="41" r="2"/><circle cx="550" cy="159" r="2"/><circle cx="635" cy="122" r="1.7"/><circle cx="618" cy="42" r="1.4"/></g>
+  <path d="m584 209 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z" fill="#CFD5A9" opacity=".45"/>
+  <!-- Low, rounded beds, with the warmth of a small private corner. -->
+  <g filter="url(#bedShadow)">
+    <path d="m57 325 165-15 97 76-176 32-86-71Z" fill="#A79771"/>
+    <path d="m57 325 86 72 176-31v21l-176 33-86-73Z" fill="#B8A37C"/>
+    <path d="M62 318c0-10 10-18 22-19l127-10c11-1 20 1 28 7l77 62c8 7 7 15-4 17l-160 29c-10 2-18 0-24-5l-63-55c-7-6-9-12-3-17Z" fill="url(#bed)"/>
+    <path d="m103 310 56-5 44 32-59 9Z" fill="#EEEBD4"/>
+    <path d="m110 311 43-4 41 28-49 7Z" fill="#E2E2C8"/>
+    <path d="m173 299 48-4 86 66-156 29-55-47 51-8Z" fill="#829B81"/>
+    <path d="m145 344 17 15m2-26 18 15m1-26 18 15m1-26 18 15m-56 44 17 15m2-26 18 15m1-26 18 15m1-26 18 15m-56 44 17 15m2-26 18 15m1-26 18 15m1-26 18 15" stroke="#BAC8AA" stroke-opacity=".25" stroke-width="2"/>
+    <path d="M74 356v25m81 29v28m143-52v24" stroke="#8E835F" stroke-width="9" stroke-linecap="round"/>
+    <!-- Second bed. -->
+    <path d="m340 311 137-16 110 69-164 36-83-66Z" fill="#A79771"/>
+    <path d="m340 311 83 67 164-34v21l-164 36-83-66Z" fill="#B8A37C"/>
+    <path d="M346 305c1-10 9-17 20-18l102-12c12-1 21 1 29 6l89 57c8 6 8 13-3 16l-151 32c-10 2-17 0-24-5l-59-49c-8-6-9-14-3-20Z" fill="url(#bed)"/>
+    <path d="m376 296 53-7 45 28-58 11Z" fill="#EEEBD4"/>
+    <path d="m382 296 45-5 39 25-49 9Z" fill="#E2E2C8"/>
+    <path d="m446 284 29-3 102 65-144 29-50-40 39-10Z" fill="#BEC8A3"/>
+    <path d="m442 317 90 56m-77-65 89 55m-115-37 67 42" stroke="#DCE0BF" stroke-opacity=".4" stroke-width="2"/>
+    <path d="M355 344v23m78 29v25m137-49v23" stroke="#8E835F" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <!-- Books, rounded lamp, and a small cuddly companion. -->
+  <path d="M587 283h81v24h-81Z" fill="#BAA783"/><path d="M594 304v52m66-52v52" stroke="#9C916F" stroke-width="7" stroke-linecap="round"/>
+  <path d="M600 264h35v7h-35Z" fill="#D1CEAF"/><path d="M604 257h35v7h-35Z" fill="#91A281"/>
+  <path d="M644 255v28" stroke="#B9B89A" stroke-width="3"/><path d="M630 257c0-16 6-25 14-25s14 9 14 25Z" fill="#DFD4AA"/>
+  <ellipse cx="123" cy="472" rx="64" ry="15" fill="#536D59" opacity=".17"/>
+  <ellipse cx="123" cy="453" rx="26" ry="21" fill="#BDA67D"/><circle cx="123" cy="425" r="21" fill="#CDB58E"/><circle cx="105" cy="409" r="9" fill="#CDB58E"/><circle cx="141" cy="409" r="9" fill="#CDB58E"/><ellipse cx="123" cy="431" rx="11" ry="8" fill="#E1CCAA"/><circle cx="116" cy="422" r="2" fill="#4C5C45"/><circle cx="130" cy="422" r="2" fill="#4C5C45"/><ellipse cx="123" cy="428" rx="3" ry="2" fill="#6C7054"/>
+  <path d="m103 446-14 10m54-10 14 10" stroke="#BDA67D" stroke-width="13" stroke-linecap="round"/><ellipse cx="110" cy="471" rx="12" ry="6" fill="#B39D74"/><ellipse cx="136" cy="471" rx="12" ry="6" fill="#B39D74"/>
+  <path d="M651 406h38l-5 50h-28Z" fill="#A48E68"/><path d="M670 407V321m0 46-22-21m22 7 17-19" stroke="#506E4D" stroke-width="3"/><ellipse cx="646" cy="340" rx="9" ry="20" transform="rotate(-37 646 340)" fill="#729069"/><ellipse cx="689" cy="330" rx="9" ry="22" transform="rotate(28 689 330)" fill="#82986F"/><ellipse cx="670" cy="315" rx="10" ry="23" fill="#7A9468"/>
+</svg>

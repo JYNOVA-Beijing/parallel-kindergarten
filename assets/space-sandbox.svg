@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" fill="none">
+  <title>智慧城市示教沙盘空间构想</title>
+  <desc>阳光穿过落地窗，照亮木质教室里的微型城市、轨道小车与孩子的探索桌。</desc>
+  <defs>
+    <linearGradient id="wall" x1="360" y1="0" x2="360" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#EEEADA"/><stop offset="1" stop-color="#D6D7BF"/></linearGradient>
+    <linearGradient id="window" x1="180" y1="0" x2="180" y2="327" gradientUnits="userSpaceOnUse"><stop stop-color="#DDE4CE"/><stop offset="1" stop-color="#ADB88B"/></linearGradient>
+    <linearGradient id="wood" x1="0" y1="291" x2="720" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#E3CEAA"/><stop offset="1" stop-color="#C6AA7C"/></linearGradient>
+    <filter id="soft"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#4A583A" flood-opacity=".16"/></filter>
+    <clipPath id="windowClip"><path d="M54 32h300v273H54Z"/></clipPath>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h720v500H0z"/>
+  <path d="m0 311 720-16v205H0Z" fill="url(#wood)"/>
+  <path d="m0 391 720-34M0 462l720-44M159 307 46 500m245-197-35 197m159-200 65 200m47-203 157 203" stroke="#B8A17B" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M38 16h333v301H38Z" fill="#D5D1B6"/>
+  <g clip-path="url(#windowClip)">
+    <path d="M54 32h300v273H54Z" fill="url(#window)"/>
+    <circle cx="266" cy="84" r="33" fill="#F7DFC0"/>
+    <path d="M40 224c71-77 113-18 165-36 60-20 95-5 165 38v90H40Z" fill="#A6B58A"/>
+    <path d="M67 311V93m0 47-21-23m21 67 26-31" stroke="#627D55" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="67" cy="95" rx="42" ry="75" fill="#7C9769"/>
+    <path d="M301 308V145" stroke="#6C8259" stroke-width="5"/>
+    <ellipse cx="301" cy="151" rx="40" ry="67" fill="#859D72"/>
+    <path d="M54 294c79-20 174-19 300-9v21H54Z" fill="#8D9F70"/>
+  </g>
+  <path d="M54 32h300v273H54Zm98 0v273M253 32v273M54 176h300" stroke="#EEE7D1" stroke-width="12"/>
+  <path d="M38 311h333v12H38Z" fill="#BCBDA0"/>
+  <path d="m160 321 98 1 182 178H261Z" fill="#F6E8C7" opacity=".3"/>
+  <!-- Wall shelves and open-ended materials. -->
+  <path d="M414 132h240v9H414Zm0 91h240v9H414Z" fill="#AA8C63"/>
+  <path d="M425 123h53v9h-53Z" fill="#8B9C74"/>
+  <path d="M431 82h10v41h-10Zm14-8h12v49h-12Zm15 16h11v33h-11Z" fill="#647B58"/>
+  <path d="M490 97h22v35h-22Z" fill="#CF9D73"/><path d="m486 97 15-18 15 18Z" fill="#B7825D"/>
+  <circle cx="567" cy="105" r="26" stroke="#879C6C" stroke-width="6"/><path d="M549 124h37v8h-37Z" fill="#AE9772"/>
+  <path d="M620 113V87m0 9-12-10m12 17 13-10" stroke="#6D8958" stroke-width="3" stroke-linecap="round"/>
+  <path d="M606 112h29l-5 20h-19Z" fill="#B98F69"/>
+  <path d="M435 195h58v28h-58Z" fill="#C4AF83"/><path d="M440 200h48v3h-48m0 7h48v3h-48" fill="#E5CFAB"/>
+  <path d="M516 210h39v13h-39Zm4-12h30v12h-30Z" fill="#789168"/>
+  <path d="M587 184h15v39h-15Zm19 9h11v30h-11Zm14-5 12-3 9 36-12 3Z" fill="#C48F67"/>
+  <path d="M547 0v40" stroke="#9E9E7C" stroke-width="3"/><path d="M500 69c1-22 20-38 47-38 26 0 46 16 47 38Z" fill="#7B9166"/><ellipse cx="547" cy="69" rx="47" ry="7" fill="#C6CFAB"/>
+  <!-- Miniature city, generous tabletop, rounded and tactile. -->
+  <ellipse cx="360" cy="426" rx="235" ry="46" fill="#7A7857" opacity=".13"/>
+  <g filter="url(#soft)">
+    <path d="m173 354 9 107m337-111-9 111" stroke="#A17E54" stroke-width="16" stroke-linecap="round"/>
+    <path d="M116 324c0-14 20-30 53-34l291-38c24-3 43 1 61 12l103 63c19 12 14 29-9 40l-273 76c-19 5-39 4-57-4L133 367c-11-5-17-10-17-18Z" fill="#BC976C"/>
+    <path d="M127 320c-5-8 7-17 32-21l302-39c23-3 38 0 53 10l105 62c11 7 8 16-11 23l-272 77c-17 4-32 3-48-4l-148-66c-15-7-18-14-13-21Z" fill="#D9C49B"/>
+    <path d="m157 321 302-39c15-2 25 1 37 8l85 48-254 72-170-74Z" fill="#A7B78A"/>
+    <path d="m198 332 242-29c14-2 24-1 34 5l54 31-199 56-131-56c-5-2-5-5 0-7Z" stroke="#F3E9C9" stroke-width="16" stroke-linejoin="round"/>
+    <path d="m198 332 242-29c14-2 24-1 34 5l54 31-199 56-131-56c-5-2-5-5 0-7Z" stroke="#91997C" stroke-width="2" stroke-dasharray="4 6" stroke-linejoin="round"/>
+    <!-- Small architectural blocks, fully shaded. -->
+    <path d="m296 306 34-7 25 13-34 8Z" fill="#F0D5A7"/><path d="m296 306 25 14v48l-25-13Z" fill="#E6C696"/><path d="m321 320 34-8v48l-34 8Z" fill="#C3AB7E"/>
+    <path d="m304 317 9 5v9l-9-4Zm0 17 9 5v9l-9-4Z" fill="#6C8266"/><path d="m329 326 16-4v9l-16 4Zm0 17 16-4v9l-16 4Z" fill="#748A69"/>
+    <path d="m366 316 31-8 26 14-31 9Z" fill="#E6E3CC"/><path d="m366 316 26 15v48l-26-14Z" fill="#DBDDC6"/><path d="m392 331 31-9v48l-31 9Z" fill="#B5C2A2"/>
+    <path d="m374 329 10 6v11l-10-6Zm0 20 10 6v11l-10-6Zm26-12 15-4v10l-15 4Zm0 18 15-4v10l-15 4Z" fill="#55745B"/>
+    <path d="m441 290 25-5 18 10-25 6Z" fill="#D48B61"/><path d="m441 290 18 11v31l-18-10Z" fill="#F0DCC0"/><path d="m459 301 25-6v31l-25 6Z" fill="#D4BA96"/>
+    <path d="m449 300 6 3v10l-6-3m18-3 10-2v9l-10 3" fill="#6E8061"/>
+    <!-- Trees and a tiny autonomous car. -->
+    <path d="M257 346v15m193-20v15m-27 27v13" stroke="#7A825A" stroke-width="3"/>
+    <circle cx="257" cy="339" r="12" fill="#6E8C5B"/><circle cx="450" cy="336" r="10" fill="#6E8C5B"/><circle cx="423" cy="377" r="10" fill="#7B9663"/>
+    <path d="m223 355 18-5 22 11-18 6Z" fill="#F1E7D0"/><path d="m223 355 22 12v7l-22-12Zm22 12 18-6v7l-18 6Z" fill="#CFD6BF"/>
+    <path d="m233 352 8-2 12 6-9 3Z" fill="#385C49"/><ellipse cx="230" cy="365" rx="3" ry="4" fill="#496149"/><ellipse cx="253" cy="370" rx="3" ry="4" fill="#496149"/>
+  </g>
+  <!-- Materials stool and potted greenery. -->
+  <path d="M568 421v37m58-43 3 35" stroke="#A9885E" stroke-width="9" stroke-linecap="round"/><ellipse cx="596" cy="415" rx="48" ry="17" fill="#E2C697"/>
+  <path d="M633 303h53l-7 58h-38Z" fill="#B88C66"/><path d="M640 313h39m-38 8h37m-36 8h35" stroke="#D2AA80" stroke-width="2"/>
+  <path d="M659 303V196m0 69-26-31m26 12 23-34" stroke="#6C8158" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="632" cy="229" rx="11" ry="25" transform="rotate(-40 632 229)" fill="#6D895F"/><ellipse cx="683" cy="211" rx="11" ry="26" transform="rotate(36 683 211)" fill="#829B6B"/><ellipse cx="659" cy="192" rx="12" ry="27" fill="#789363"/>
+  <path d="M62 360h49v47H62Z" fill="#F0D6AA"/><path d="m62 360 25-10 24 10-25 10Z" fill="#F8E5C4"/><path d="m86 370 25-10v47l-25 11Z" fill="#D1B88A"/>
+</svg>
