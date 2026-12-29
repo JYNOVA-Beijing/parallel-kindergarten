@@ -461,9 +461,9 @@ img {
 }
 .section-description {
   color:var(--muted);
-  font-size:13px;
-  line-height:2.1;
-  max-width:455px;
+  font-size:15px;
+  line-height:1.95;
+  max-width:500px;
 }
 .roles {
   display:grid;
@@ -499,13 +499,13 @@ img {
 }
 .role p {
   color:var(--muted);
-  font-size:12px;
-  line-height:2;
-  max-width:325px;
+  font-size:14px;
+  line-height:1.95;
+  max-width:360px;
 }
 .role small {
-  font-size:9px;
-  color:#82907b;
+  font-size:10px;
+  color:var(--muted);
   letter-spacing:1.5px;
   display:block;
   margin-top:20px;
@@ -515,8 +515,11 @@ img {
   align-items:center;
   gap:10px;
   margin-top:34px;
+  padding:16px 20px;
+  background:#eaece1;
+  border-radius:12px;
   color:var(--muted);
-  font-size:11px;
+  font-size:13px;
 }
 .principle-note svg {
   width:16px;
@@ -748,7 +751,7 @@ img {
   color:var(--orange);
 }
 .acp-step p {
-  font-size:12px;
+  font-size:14px;
   color:var(--muted);
 }
 .acp-step strong {
@@ -756,10 +759,8 @@ img {
   color:var(--ink);
   margin-right:8px;
 }
-.reference-note {
-  font-size:9px!important;
-  line-height:1.8!important;
-  margin-top:17px!important;
+.history-entry-link {
+  margin-top:20px;
 }
 .scientist-invitation {
   padding-bottom:90px;
@@ -1313,7 +1314,7 @@ img {
     gap:10px;
   }
   .section-description {
-    font-size:12px;
+    font-size:14px;
   }
   .roles {
     grid-template-columns:1fr;
@@ -1346,16 +1347,16 @@ img {
   }
   .role p {
     max-width:none;
-    font-size:11px;
   }
   .role small {
     margin-top:10px;
-    font-size:8px;
+    font-size:9px;
   }
   .principle-note {
-    font-size:9px;
+    font-size:12px;
     gap:8px;
     align-items:start;
+    padding:13px;
     margin-top:25px;
   }
   .spaces {
@@ -1463,9 +1464,6 @@ img {
   }
   .acp-step strong {
     display:inline;
-  }
-  .reference-note {
-    font-size:8px!important;
   }
   .scientist-invitation {
     padding-bottom:53px;
